@@ -5,7 +5,7 @@
       "name": "Byrjun uppboðs"
     },
     {
-      "eventCount": 178,
+      "eventCount": 180,
       "name": "Framhald uppboðs"
     },
     {
@@ -18,22 +18,22 @@
     }
   ],
   "counts": {
-    "active": 3,
+    "active": 1,
     "addedEvents": 532,
     "changedEvents": 78,
-    "events": 1100,
+    "events": 1102,
     "finished": 39,
     "listings": 385,
-    "removed": 343,
-    "removedEvents": 490,
-    "sourcePresent": 42
+    "removed": 345,
+    "removedEvents": 492,
+    "sourcePresent": 40
   },
   "database": {
     "filename": "uppbod-history.sqlite",
     "schemaVersion": 2,
-    "sha256": "e2ec5fecabe5acdfd6238a54a6e2cb1e90f5cc4678c7162f9432de4be5d2eed0",
+    "sha256": "9fbfb82a6bf33db23f8c6d7bb7568e655fdcb621eebffa7bfecff15fea421f03",
     "sizeBytes": 1433600
   },
-  "generatedAt": "2026-12-04T16:22:27.631000Z",
+  "generatedAt": "2026-12-08T00:01:01.084000Z",
   "version": 2
 }
