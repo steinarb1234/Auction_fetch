@@ -1,11 +1,11 @@
 {
   "auctionTypes": [
     {
-      "eventCount": 545,
+      "eventCount": 546,
       "name": "Byrjun uppboðs"
     },
     {
-      "eventCount": 180,
+      "eventCount": 181,
       "name": "Framhald uppboðs"
     },
     {
@@ -19,21 +19,21 @@
   ],
   "counts": {
     "active": 16,
-    "addedEvents": 547,
+    "addedEvents": 548,
     "changedEvents": 78,
-    "events": 1117,
+    "events": 1119,
     "finished": 39,
-    "listings": 400,
-    "removed": 345,
-    "removedEvents": 492,
+    "listings": 401,
+    "removed": 346,
+    "removedEvents": 493,
     "sourcePresent": 55
   },
   "database": {
     "filename": "uppbod-history.sqlite",
     "schemaVersion": 2,
-    "sha256": "6b744d0dfcaf98e8da6a0f954ab3d4371f313c71bf5ddde24dce8179f43d9320",
+    "sha256": "9c68e85aa3c3878c593c95e02926d451950bdaed56bd5ddb42198bd22885400e",
     "sizeBytes": 1454080
   },
-  "generatedAt": "2026-12-09T06:51:13.058000Z",
+  "generatedAt": "2026-12-09T21:58:11.103000Z",
   "version": 2
 }
