@@ -1,7 +1,7 @@
 {
   "auctionTypes": [
     {
-      "eventCount": 546,
+      "eventCount": 574,
       "name": "Byrjun uppboðs"
     },
     {
@@ -13,27 +13,27 @@
       "name": "Lausafjáruppboð"
     },
     {
-      "eventCount": 106,
+      "eventCount": 107,
       "name": "Sölu lokið"
     }
   ],
   "counts": {
-    "active": 16,
-    "addedEvents": 548,
+    "active": 44,
+    "addedEvents": 576,
     "changedEvents": 78,
-    "events": 1119,
-    "finished": 39,
-    "listings": 401,
-    "removed": 346,
-    "removedEvents": 493,
-    "sourcePresent": 55
+    "events": 1148,
+    "finished": 38,
+    "listings": 426,
+    "removed": 344,
+    "removedEvents": 494,
+    "sourcePresent": 82
   },
   "database": {
     "filename": "uppbod-history.sqlite",
     "schemaVersion": 2,
-    "sha256": "9c68e85aa3c3878c593c95e02926d451950bdaed56bd5ddb42198bd22885400e",
-    "sizeBytes": 1454080
+    "sha256": "d75010c937d5194cb94a1664f5e4a32b643294c6cd8d8d0ac7f83547aefac472",
+    "sizeBytes": 1519616
   },
-  "generatedAt": "2026-12-09T21:58:11.103000Z",
+  "generatedAt": "2026-12-10T10:19:58.942000Z",
   "version": 2
 }
