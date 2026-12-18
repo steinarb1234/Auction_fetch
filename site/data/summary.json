@@ -1,7 +1,7 @@
 {
   "auctionTypes": [
     {
-      "eventCount": 610,
+      "eventCount": 621,
       "name": "Byrjun uppboðs"
     },
     {
@@ -18,22 +18,22 @@
     }
   ],
   "counts": {
-    "active": 11,
+    "active": 0,
     "addedEvents": 576,
     "changedEvents": 81,
-    "events": 1188,
+    "events": 1199,
     "finished": 34,
     "listings": 426,
-    "removed": 381,
-    "removedEvents": 531,
-    "sourcePresent": 45
+    "removed": 392,
+    "removedEvents": 542,
+    "sourcePresent": 34
   },
   "database": {
     "filename": "uppbod-history.sqlite",
     "schemaVersion": 2,
-    "sha256": "ce5e546658605eaa23f8110684e93afa4bf5b40c4cbd8f7753efca616f0ea542",
-    "sizeBytes": 1556480
+    "sha256": "96c114daf89f780339f7075389741eb6ba038fea3fd5e368dbe4a1292f929c6a",
+    "sizeBytes": 1564672
   },
-  "generatedAt": "2026-12-17T19:24:53.206000Z",
+  "generatedAt": "2026-12-18T02:11:01.333000Z",
   "version": 2
 }
