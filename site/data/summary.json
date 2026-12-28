@@ -13,7 +13,7 @@
       "name": "Lausafjáruppboð"
     },
     {
-      "eventCount": 111,
+      "eventCount": 112,
       "name": "Sölu lokið"
     }
   ],
@@ -21,19 +21,19 @@
     "active": 0,
     "addedEvents": 576,
     "changedEvents": 81,
-    "events": 1199,
-    "finished": 34,
+    "events": 1200,
+    "finished": 33,
     "listings": 426,
-    "removed": 392,
-    "removedEvents": 542,
-    "sourcePresent": 34
+    "removed": 393,
+    "removedEvents": 543,
+    "sourcePresent": 33
   },
   "database": {
     "filename": "uppbod-history.sqlite",
     "schemaVersion": 2,
-    "sha256": "96c114daf89f780339f7075389741eb6ba038fea3fd5e368dbe4a1292f929c6a",
+    "sha256": "55ed53aaaecc7605ff7dc8860e4a43e37a18222553ffe2077b8c42351bfcb50e",
     "sizeBytes": 1564672
   },
-  "generatedAt": "2026-12-18T02:11:01.333000Z",
+  "generatedAt": "2026-12-28T16:59:24.906000Z",
   "version": 2
 }
